@@ -10,14 +10,13 @@ Here is an example of a typical entry in the config file:
 "minecraft:zombie": {
   "[0, 100]": [
     {
-      "amount": "[1, 1]",
       "chance": 0.5,
       "item": "minecraft:cobblestone"
     }
   ],
   "[50, 150]": [
     {
-      "amount": "[1, 1]",
+      "amount": "[1, 3]",
       "chance": 0.25,
       "item": "minecraft:stone"
     }
