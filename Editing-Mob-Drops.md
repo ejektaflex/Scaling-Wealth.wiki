@@ -24,10 +24,10 @@ Here is an example of a typical entry in the config file:
 ```
 Here is a description of each key:
 * `minecraft:zombie` - A string describing the entity in question. You can get an entity's name via CraftTweaker.
-  * `[0, 100]` - The interval within which the nested items will drop. 
+  * `[0, 100]` - The interval of difficulty within which the nested items will drop. 
     * an itemstack entry
-      * `amount` - (Optional, default: `[1, 1]`) The amount of this item that will drop. Could be anything, e.g. `[0, 4]`. Make sure this is a closed interval.
-      * `chance` - (Optional, default: `1.0`) The chance, out of 1.0 (100%), that this item will drop.
+      * `amount` - (Optional, default: `[1, 1]`) The amount of this item that will drop. Could be anything, e.g. `[0, 4]`. This should be an open interval to avoid confusion.
+      * `chance` - (Optional, default: `1.0`) The chance, out of 1.0 (100%), that this item will drop. Keep in mind that you can drop multiple items.
       * `item` - A string describing the item that drops.
       * `nbt` - (Optional, default: `null`) A JSON object containing the item's NBT data (experimental)
 
