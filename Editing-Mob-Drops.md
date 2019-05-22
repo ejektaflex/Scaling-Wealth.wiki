@@ -28,7 +28,7 @@ Here is a description of each key:
   * `[0, 100]` - The interval of difficulty within which the nested items will drop. 
     * an itemstack entry
       * `amount` - (Optional, default: `[1, 1]`) The amount of this item that will drop. Could be anything, e.g. `[0, 4]`. This should be an open interval to avoid confusion.
-      * `chance` - (Optional, default: `1.0`) The chance, out of 1.0 (100%), that this item will drop. Keep in mind that you can drop multiple items.
+      * `chance` - (Optional, default: `1.0`) The chance, out of 1.0 (100%), that this item will drop. Keep in mind that you can drop multiple different items.
       * `item` - A string describing the item that drops.
       * `nbt` - (Optional, default: `null`) A JSON object containing the item's NBT data (experimental)
 
