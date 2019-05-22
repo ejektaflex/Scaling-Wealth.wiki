@@ -6,21 +6,21 @@ This file will allow you to edit the items that drop for each mob, and at what d
 Here is an example of a typical entry in the config file:
 ```json
 "minecraft:zombie": {
-      "[0, 100]": [
-        {
-          "amount": "[1, 1]",
-          "chance": 0.5,
-          "item": "minecraft:cobblestone"
-        }
-      ],
-      "[50, 150]": [
-        {
-          "amount": "[1, 1]",
-          "chance": 0.25,
-          "item": "minecraft:stone"
-        }
-      ]
+  "[0, 100]": [
+    {
+      "amount": "[1, 1]",
+      "chance": 0.5,
+      "item": "minecraft:cobblestone"
     }
+  ],
+  "[50, 150]": [
+    {
+      "amount": "[1, 1]",
+      "chance": 0.25,
+      "item": "minecraft:stone"
+    }
+  ]
+}
 ```
 Here is a description of each key:
 * `minecraft:zombie` - A string describing the entity in question. You can get an entity's name via CraftTweaker.
