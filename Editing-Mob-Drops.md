@@ -1,5 +1,7 @@
 Editing mob drops is quite easy. All you need to do is edit `config/scalingwealth/drops.json`.
 
+**Note**: The `drops.json` file can be reloaded by running `/scw reload`. If there are errors, it will tell you to check the console to see where you've tripped up. Loading a game with a faulty `drops.json` will cause a crash, giving a detailed error message about what went wrong whereas reloading the config in-game will just tell you what went wrong without crashing. For this reason, you should be editing the config files and reloading them in-game if you want to be efficient.
+
 This file will allow you to edit the items that drop for each mob, and at what difficulty range they each drop.
 
 ### A Typical Entry
