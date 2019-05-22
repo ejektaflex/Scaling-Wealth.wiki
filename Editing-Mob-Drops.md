@@ -35,7 +35,7 @@ Here is a description of each key:
 
 
 ## Intervals
-As you can see, the config makes use of intervals. Square brackets mean a that the range of numbers includes the given end number, but round parenthesis brackets mean that the range of brackets does *not* include the given end number. So:
+As you can see, the config makes use of intervals. Square brackets mean that the range of numbers includes the given end number, but round parenthesis brackets mean that the range of brackets does *not* include the given end number. So:
  * `(0, 10)` == `0 < x < 10`.
  * `[0, 10]` == `0 <= x <= 10`.
  * `[0, 10)` == `0 <= x < 10`.
