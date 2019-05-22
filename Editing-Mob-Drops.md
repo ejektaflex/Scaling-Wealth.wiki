@@ -43,10 +43,10 @@ As you can see, the config makes use of intervals. Square brackets mean that the
 
 ### Reverse Intervals
 I also added reverse intervals, so if you wanted to make it so that certain loot only drops when under difficulty level 50 and over difficulty level 100, you'd use `]50, 100[` (If including levels 50 and 100), or `)50, 100(` if not including those levels. So:
-* `]0, 10[` == `x <= 0` or `x >= 10`
-* `)0, 10(` == `x < 0` or `x > 10`
-* `]0, 10(` == `x <= 0` or `x > 10`
-* `)0, 10[` == `x < 10` or `x >= 10`
+* `]0, 10[` == `x <= 0` and `x >= 10`
+* `)0, 10(` == `x < 0` and `x > 10`
+* `]0, 10(` == `x <= 0` and `x > 10`
+* `)0, 10[` == `x < 10` and `x >= 10`
 
 
 
